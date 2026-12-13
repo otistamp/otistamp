@@ -8,10 +8,10 @@ otistamp@github:~$ cat profile.txt
 
 # Otis Stamp
 
-**Principal Backend Engineer &nbsp;·&nbsp; Gainesville, FL**
+**Principal Platform Engineer &nbsp;·&nbsp; Gainesville, FL**
 
-Forward-thinking engineer with 12+ years building distributed backend systems at scale.<br>
-Greenfield to production. Platform services. Data pipelines. Third-party integrations.
+Platform team at Feathr: AWS, EKS, infrastructure-as-code and CI/CD for the engineering org.<br>
+A decade-plus of backend and data engineering underneath.
 
 <br>
 
@@ -42,6 +42,11 @@ Greenfield to production. Platform services. Data pipelines. Third-party integra
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-1e1e2e?style=flat-square&logo=kubernetes&logoColor=89b4fa)
 ![Docker](https://img.shields.io/badge/Docker-1e1e2e?style=flat-square&logo=docker&logoColor=74c7ec)
 ![Terraform](https://img.shields.io/badge/Terraform-1e1e2e?style=flat-square&logo=terraform&logoColor=cba6f7)
+![OpenTofu](https://img.shields.io/badge/OpenTofu-1e1e2e?style=flat-square&logo=opentofu&logoColor=f9e2af)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1e1e2e?style=flat-square&logo=githubactions&logoColor=89b4fa)
+![Argo CD](https://img.shields.io/badge/Argo_CD-1e1e2e?style=flat-square&logo=argo&logoColor=fab387)
+![Prometheus](https://img.shields.io/badge/Prometheus-1e1e2e?style=flat-square&logo=prometheus&logoColor=f38ba8)
+![Grafana](https://img.shields.io/badge/Grafana-1e1e2e?style=flat-square&logo=grafana&logoColor=fab387)
 ![AWS](https://img.shields.io/badge/AWS-1e1e2e?style=flat-square&logo=amazonaws&logoColor=fab387)
 ![GCP](https://img.shields.io/badge/GCP-1e1e2e?style=flat-square&logo=googlecloud&logoColor=74c7ec)
 
@@ -58,12 +63,24 @@ Greenfield to production. Platform services. Data pipelines. Third-party integra
 
 ---
 
+### `> ls projects/`
+
+<br>
+
+- [**glitchwing**](https://github.com/otistamp/glitchwing) - pure-Rust neon-HUD cockpit for cheap WiFi-camera toy drones
+- [**PostHog Terraform provider**](https://github.com/PostHog/terraform-provider-posthog/pull/159) - added the `anonymize_ips` project setting
+- [**flask-caching**](https://github.com/pallets-eco/flask-caching/pull/638) - Python 3.14 annotation fix for `memoize`/`cached`
+
+<br>
+
+---
+
 ### `> cat experience.log`
 
 <br>
 
 ```
-Feathr          Principal Backend Engineer    2025 - present
+Feathr          Principal Platform Engineer   2025 - present
 Trajector       Senior Software Engineer      2022 - 2024
 Feathr          Senior Software Engineer      2018 - 2022
 Peerfit         Lead Backend Engineer         2016 - 2018
